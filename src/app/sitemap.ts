@@ -6,6 +6,7 @@ import { posts } from '@/data/blog'
 import { aboutPages } from '@/data/aboutPages'
 import { routes } from '@/data/routes'
 import { countries } from '@/data/countries'
+import { isNeighborhoodIndexed } from '@/data/districts/indexedNeighborhoods'
 
 /**
  * Yalnızca indexlenmesi gereken kanonik adresler. `lastModified` sadece gerçek
@@ -62,7 +63,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const neighborhoodPages: MetadataRoute.Sitemap = districts.flatMap((district) =>
-    district.neighborhoods.map((n) => ({
+    district.neighborhoods
+      .filter((n) => isNeighborhoodIndexed(district.path, n.slug))
+      .map((n) => ({
       url: `${site.url}/bolgeler/${district.path}/${n.slug}`,
      
       changeFrequency: 'monthly' as const,

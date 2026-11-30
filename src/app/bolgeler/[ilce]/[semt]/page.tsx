@@ -17,6 +17,7 @@ import RelatedLinks from '@/components/RelatedLinks'
 import { relatedForNeighborhood } from '@/lib/related'
 import { pageMeta, serviceJsonLd } from '@/lib/seo'
 import { ek } from '@/lib/tr'
+import { isNeighborhoodIndexed } from '@/data/districts/indexedNeighborhoods'
 
 type Props = { params: { ilce: string; semt: string } }
 
@@ -32,11 +33,14 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!district || !neighborhood) return {}
   // "Şereflikoçhisar Merkez | Şereflikoçhisar Ankara" gibi tekrarlarda ilçe adı atlanıyor.
   const scope = neighborhood.name.startsWith(district.name) ? 'Ankara' : `${district.name} Ankara`
-  return pageMeta({
+  const meta = pageMeta({
     title: `${neighborhood.name} Evden Eve Nakliyat | ${scope}`,
     description: `${neighborhood.name} evden eve nakliyat: ${scope} içinde asansörlü, ambalajlı ve sigortalı ev taşıma. Ücretsiz keşif, aynı gün söküm, taşıma ve kurulum.`,
     path: `/bolgeler/${district.path}/${neighborhood.slug}`,
   })
+  // Özgün içeriği yazılana kadar semtler dizin dışı (bkz. indexedNeighborhoods.ts).
+  if (isNeighborhoodIndexed(district.path, neighborhood.slug)) return meta
+  return { ...meta, robots: { index: false, follow: true } }
 }
 
 export default function NeighborhoodPage({ params }: Props) {
