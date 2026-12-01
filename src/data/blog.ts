@@ -1669,6 +1669,92 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'ofis-tasimada-arsiv-duzeni',
+    title: 'Ofis Taşımada Arşiv ve Evrak Düzeni',
+    metaTitle: 'Ofis Taşımada Arşiv Düzeni',
+    metaDescription:
+      'Ofis taşırken arşiv nasıl paketlenir, dosya dolapları nasıl taşınır, gizli evrak nasıl korunur? Kutu numaralandırma ve teslim düzeni için saha notlarımız.',
+    excerpt:
+      'Ofis taşımalarında en çok zaman kaybı arşivde yaşanıyor. Kutular doğru numaralandığında yeni ofiste iş ertesi gün akmaya başlıyor.',
+    date: '2026-12-01',
+    readingMinutes: 7,
+    image: {
+      src: '/img/kamyon-ici-yukleme.webp',
+      width: 1536,
+      height: 2048,
+      alt: 'Kamyon kasasında mavi balonlu naylonla sarılmış, biri iple bağlanmış iki uzun dolap',
+      title: 'Dolaplar kamyon kasasına yerleştirilirken',
+      caption: 'Dosya dolapları içi boşaltılıp sarıldıktan sonra kasaya dik olarak yerleşiyor.',
+      description: 'Kırmızı duvarlı, ahşap zeminli bir kamyon kasasında mavi balonlu naylon ve streç filmle sarılmış iki uzun dolap yan yana duruyor; soldaki dolap iple bağlanmış, yanlarında katlanmış kırmızı battaniyeler ve gri bir yatak bulunuyor.',
+    },
+    body: [
+      {
+        type: 'p',
+        text: 'Ofis taşımalarında eşyanın büyük kısmı bir günde yerine oturuyor, arşiv ise günlerce peşinizi bırakmıyor. Bunun sebebi kutuların az olması değil, hangi kutuda ne olduğunun bilinmemesi. Bir sözleşmeyi ya da geçen yılın faturasını aramak için on kutu açmak zorunda kalan ekip, yeni ofiste bir hafta verim kaybediyor. Aşağıda ofis taşımalarında arşivi nasıl düzene soktuğumuzu anlattık.',
+      },
+      { type: 'h2', text: 'Önce ayıklayın, sonra paketleyin' },
+      {
+        type: 'p',
+        text: 'Taşıma, arşivi ayıklamak için en iyi fırsat. Saklama süresi dolmuş evrakı, iki kopyası bulunan dosyaları ve artık kullanılmayan katalogları yeni ofise taşımanın anlamı yok. Her departmandan bir kişi kendi dolabını gözden geçirsin; bu iş bir öğleden sonra sürüyor ama taşınacak kutu sayısını belirgin biçimde düşürüyor. Atılacak evrak kâğıt olarak çöpe gitmez, imha edilecek diye ayrı toplanır ve kurumunuzun imha prosedürüne göre işlenir.',
+      },
+      { type: 'h2', text: 'Kutuları departmana ve yıla göre numaralayın' },
+      {
+        type: 'p',
+        text: 'Arşiv kutusunun üstünde üç bilgi olmalı: departman, yıl aralığı ve sıra numarası. Mesela "Muhasebe 2023 / 4" gibi. Yazıyı kutunun kapağına değil iki yan yüzüne yazın, çünkü kutular üst üste istifleniyor ve kapak görünmüyor. Aynı numaraları bir tabloya işleyin; hangi kutuda hangi klasörlerin olduğunu tek satırla yazmak yeterli. Bu tablo, varışta eksik kutu olup olmadığını anlamanın da en hızlı yolu.',
+      },
+      {
+        type: 'p',
+        text: 'Kutuları ağır doldurmayın. Evrak göründüğünden ağırdır; ağzına kadar dolu bir arşiv kutusu hem taşırken sorun çıkarır hem de alttan patlar. Kutunun dörtte birini boş bırakmak, hem kaldırmayı hem istiflemeyi kolaylaştırıyor.',
+      },
+      {
+        type: 'p',
+        text: 'Departman başına bir renk belirlemek de işi kolaylaştırıyor. Kutunun yan yüzüne yapıştırılan renkli bir bant, taşıma günü hangi kutunun hangi odaya gideceğini uzaktan gösteriyor. Ekip kutuyu okumaya durmadan doğru odaya bırakıyor, siz de ertesi gün kutu taşımıyorsunuz. Renk, yazının yerini tutmuyor; ikisi birlikte kullanılıyor.',
+      },
+      { type: 'h2', text: 'Bilgisayarlar, kablolar ve yedekler' },
+      {
+        type: 'p',
+        text: 'Arşiv sadece kâğıt değil. Bilgisayarlar ve harici diskler taşınmadan önce yedeklenmiş olmalı; yolda bir şey olmasa bile fişten çekilen bir makine açılmayabiliyor ve bu riski baştan almanın anlamı yok. Masa altındaki kabloları sökerken her birinin ucuna hangi cihaza ait olduğunu yazan bir etiket yapıştırın, aynı masanın kablolarını tek torbada toplayın. Ekranları ve kasaları kendi kutuları yoksa battaniyeyle sarıp dik taşıyoruz, kasaların içine başka bir şey koymuyoruz.',
+      },
+      { type: 'h2', text: 'Gizli evrak ayrı gider' },
+      {
+        type: 'p',
+        text: 'Personel özlük dosyaları, müşteri bilgileri, mali kayıtlar ve imzalı nüshalar genel arşivle aynı kutuya konmaz. Bunları ayrı kutulara koyup kutu ağzını bantla kapatıyoruz, üzerine sadece departman kodu yazıyoruz. Bu kutuların kimde olduğunu bilen bir kişi olsun, taşıma sırasında da varışta da teslimi o kişi alsın. Bazı firmalar bu kutuları ekip aracı yerine kendi aracıyla götürmeyi tercih ediyor; buna da karışmıyoruz, güzergâhı ona göre planlıyoruz.',
+      },
+      { type: 'h2', text: 'Dosya dolapları boş taşınır' },
+      {
+        type: 'p',
+        text: 'Çelik dosya dolabını içi doluyken taşımak hem dolabı hem zemini bozuyor. Çekmeceler yola çıkınca açılıyor, raylar eğiliyor, ağırlık yüzünden taşıma sırasında kontrol zorlaşıyor. Biz dolapları boşaltıp çekmeceleri sabitliyor, gövdeyi battaniye ve streçle sarıyoruz. Yüksek dolaplar kasada dik taşınıyor, yatırıldığında gövde burkuluyor. Aynısı raf sistemleri için de geçerli: raflar sökülüp paket halinde gidiyor, vidaları etiketli torbada dolabın üstüne bantlanıyor.',
+      },
+      { type: 'h2', text: 'Yeni ofiste arşiv nereye gidiyor?' },
+      {
+        type: 'p',
+        text: 'Taşımadan önce yeni ofiste arşivin duracağı yeri belirleyin ve kat planına işaretleyin. Kutular koridora bırakılırsa gün boyu bir kere daha taşınıyor. Biz kutuları doğrudan belirlenen odaya, numara sırasına göre istifliyoruz; böylece ertesi sabah aranan kutu ilk bakışta bulunuyor. Rutubet alan bir bodrum ya da kalorifer dibi arşiv için uygun değil, kâğıt ikisinden de zarar görüyor.',
+      },
+      { type: 'h2', text: 'Arşivin tamamı yeni ofise sığmıyorsa' },
+      {
+        type: 'p',
+        text: 'Küçülerek taşınan ofislerde sık yaşanan durum bu: güncel dosyalar sığıyor, eski yıllar sığmıyor. Böyle hallerde eski yılları eşya depolama tarafına alıp güncel arşivi ofiste tutmak en pratik çözüm. Depoya giden kutular listeleniyor, hangi kutunun nerede olduğu kayıt altına alınıyor ve ihtiyaç olduğunda tek kutu bile getirilebiliyor.',
+      },
+      { type: 'h2', text: 'Taşıma günü için kısa liste' },
+      {
+        type: 'ul',
+        items: [
+          'Her departman kendi dolabını taşımadan en az bir hafta önce ayıklasın.',
+          'Kutulara departman, yıl ve sıra numarası yazın, yan yüze yazın.',
+          'Kutu listesini ortak bir tabloda tutun, varışta bu listeden sayın.',
+          'Gizli evrak ayrı kutuda, bantlı ve tek sorumluyla gitsin.',
+          'Dosya dolapları ve raflar boşaltılmış olsun.',
+          'Yeni ofiste arşiv odası baştan belirlenmiş olsun.',
+          'Kutuları ağzına kadar doldurmayın.',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Ofis taşımalarında programı hafta sonuna ya da mesai dışına kurmayı tercih ediyoruz, böylece pazartesi sabahı çalışma düzeni bozulmuyor. Ücretsiz keşif sırasında kaç kutu arşiv çıkacağını, kaç dosya dolabı olduğunu ve yeni ofisteki yerleşimi birlikte not ediyoruz; malzeme ve ekip buna göre geliyor.',
+      },
+    ],
+  },
 ]
 
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug)
