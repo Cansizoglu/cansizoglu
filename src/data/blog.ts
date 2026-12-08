@@ -1755,6 +1755,98 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'cocuklu-ailede-tasinma-okul-nakli',
+    title: 'Çocuklu Ailede Taşınma: Okul Nakli ve İlk Hafta',
+    metaTitle: 'Çocuklu Ailede Taşınma ve Okul Nakli',
+    metaDescription:
+      'Çocuklu bir ailede taşınma nasıl planlanır, okul ve kreş nakli ne zaman yapılır, taşıma günü çocuk nerede durur? Sahadan aile taşımaları için notlarımız.',
+    excerpt:
+      'Çocuklu evlerde taşınma sadece eşya işi değil; okul nakli, uyku düzeni ve taşıma gününün nasıl geçtiği de plana giriyor.',
+    date: '2026-12-08',
+    readingMinutes: 7,
+    image: {
+      src: '/img/paketlenmis-mobilyalar.webp',
+      width: 1047,
+      height: 1119,
+      alt: 'Bir odada kırmızı ve mavi yorgan örtülerle sarılıp streçlenmiş koltuklar, yataklar ve sehpa',
+      title: 'Sarılıp taşımaya hazır hale getirilmiş mobilyalar',
+      caption: 'Çocuk odası eşyaları en son sökülüp yeni evde ilk kurulan parçalar oluyor.',
+      description: 'Pencereli, laminat zeminli bir odada kırmızı ve mavi yorgan örtülerle kaplanıp streç filmle sarılmış tekli koltuklar, yataklar, bir sehpa ve puflar yan yana dizili duruyor.',
+    },
+    body: [
+      {
+        type: 'p',
+        text: 'Çocuklu evlerin taşınması, eşya tarafı aynı olsa bile farklı bir plan istiyor. Yetişkin için taşınma bir günlük yorgunluk, çocuk içinse düzeninin tamamen değişmesi demek. Üstüne bir de okul ya da kreş nakli giriyor ve iş sadece eşya taşımak olmaktan çıkıyor. Aşağıda çocuklu ailelerin taşınmasında işleri kolaylaştırdığını gördüğümüz sırayı anlattık.',
+      },
+      { type: 'h2', text: 'Okul naklini taşınma tarihinden önce başlatın' },
+      {
+        type: 'p',
+        text: 'Okul ve kreş nakli, adres değişikliğine bağlı yürüyen bir işlem. Nakil şartları ve istenen belgeler okul türüne ve döneme göre değişebildiği için, tarihi netleştirdiğiniz gün mevcut okulun idaresiyle konuşmak en sağlıklısı. Yeni adresin bağlı olduğu okulu da önceden öğrenin; kayıt alanları adrese göre belirleniyor ve bu bilgi bazen ev seçiminizi bile etkiliyor. Servis kullanıyorsanız yeni güzergâhın mümkün olup olmadığını da aynı hafta sorun.',
+      },
+      {
+        type: 'p',
+        text: 'Mümkünse nakli dönem içinde bir hafta sonuna denk getirin. Çocuk cuma günü eski okulundan ayrılıp pazartesi yenisine başladığında aradaki boşluk kısalıyor. Dönem ortasında taşınmak zorundaysanız, yeni okulu taşınmadan önce bir kez gidip görmek çocuğa çok iyi geliyor.',
+      },
+      { type: 'h2', text: 'Yaz tatili mi, dönem ortası mı?' },
+      {
+        type: 'p',
+        text: 'Seçme şansınız varsa yaz tatili çocuk açısından en rahat dönem. Okul değişikliği yeni dönemin başına denk geliyor, çocuk yeni sınıfa herkesle aynı gün başlıyor ve arada kalmıyor. Buna karşılık yaz, nakliyatın en yoğun dönemi; tarihler çabuk doluyor, bu yüzden erken tarih almak gerekiyor. Kira ya da teslim tarihi yüzünden dönem ortasında taşınmak zorundaysanız da sorun değil, sadece okul nakli ve servis işini taşınma gününe bırakmayın. Bu iki işi ayrı haftalara yaymak, taşınma gününü tek işe indiriyor.',
+      },
+      { type: 'h2', text: 'Çocuğa önceden anlatın' },
+      {
+        type: 'p',
+        text: 'Taşınmayı sürpriz yapmanın kimseye faydası yok. Küçük çocuklarda en çok işe yarayan şey, yeni evi fotoğrafla göstermek ve odasının neresi olacağını baştan söylemek. Kendi eşyasının da geleceğini bilmesi önemli; birçok çocuk oyuncaklarının ve yatağının arkada kalacağını sanıyor. Mümkünse yeni eve taşınmadan önce bir kez birlikte gidin, oda boşken bile görmesi kafasındaki soruyu bitiriyor.',
+      },
+      {
+        type: 'p',
+        text: 'Okul çağındaki çocuklara görev vermek de iyi sonuç veriyor. Kendi kitaplarını kutuya koymak, kutunun üstüne ismini yazmak, oyuncaklarını ayırmak gibi işler çocuğu sürecin içine alıyor ve taşınma korkulacak bir şey olmaktan çıkıyor.',
+      },
+      { type: 'h2', text: 'Çocuk odası en son toplanır, ilk kurulur' },
+      {
+        type: 'p',
+        text: 'Taşınma hazırlığında uyguladığımız kural basit: çocuk odası eski evde en son paketlenen, yeni evde ilk kurulan oda olsun. Çocuk son güne kadar kendi odasında uyusun, yeni evde de ilk akşam yatağı kurulmuş, oyuncağı yerinde bir odaya girsin. Yatak, yorgan ve en sevdiği birkaç oyuncak kamyona en son yüklenip ilk indirilecek şekilde ayrılıyor. Biz bu parçaları ayrı işaretliyoruz ki kasanın dibinde kalmasın.',
+      },
+      {
+        type: 'p',
+        text: 'Bebekli evlerde buna bir de beslenme ve uyku saatleri ekleniyor. Mama, biberon, bez ve yedek kıyafetin bulunduğu bir çanta kamyona hiç girmesin, sizinle birlikte gelsin. Taşıma günü en çok aranan şeyler bunlar oluyor.',
+      },
+      { type: 'h2', text: 'Taşıma günü çocuk nerede dursun?' },
+      {
+        type: 'p',
+        text: 'Açık konuşalım: taşıma günü ev, çocuk için güvenli bir yer değil. Kapılar açık kalıyor, merdivende ağır parçalar inip çıkıyor, zeminde kablolar ve vidalar oluyor. Küçük çocukların o gün bir yakının yanında olması hem sizin hem ekibin işini rahatlatıyor. Bu mümkün değilse çocuk için bir oda belirleyin, o odayı en son boşaltalım ve kapısını kapalı tutun.',
+      },
+      {
+        type: 'p',
+        text: 'Yüksek katlardan asansörlü taşıma yaptığımız işlerde pencere önü ve balkon kesinlikle çocuktan uzak tutulmalı. Ekibimiz çalışırken o alana kimsenin girmemesi gerekiyor, bunu taşıma başlamadan önce ailelerle konuşuyoruz.',
+      },
+      { type: 'h2', text: 'İlk hafta neye dikkat edin' },
+      {
+        type: 'p',
+        text: 'Yeni evdeki ilk hafta, çocuğun eve alışıp alışmadığını gösteren hafta oluyor. Küçüklerde uyku bölünmesi, büyüklerde suskunluk ilk günlerde normal; düzen oturdukça geçiyor. Bu dönemde evi bir an önce toparlamak, kutuları ortadan kaldırmak en çok işe yarayan şey. Birkaç başlık yeterli:',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Çocuğun odasını ilk gün tamamlayın, kutular arada kalmasın.',
+          'Uyku ve yemek saatlerini eski düzene göre sürdürün.',
+          'Yeni okulun yolunu birlikte bir kez yürüyün ya da gidin.',
+          'Eski arkadaşlarıyla görüşmeyi tamamen kesmeyin.',
+          'Yeni evin tehlikeli noktalarını ilk gün gösterin.',
+          'Montaj bekleyen mobilya varsa çocuk odasındakini öne alın.',
+        ],
+      },
+      { type: 'h2', text: 'Eşya tarafında bizim yaptıklarımız' },
+      {
+        type: 'p',
+        text: 'Aile taşımalarında çocuk odası mobilyasını sökerken vidaları torbalayıp gövdeye bantlıyor, karyola ve beşik gibi parçaları yeni evde ilk kuruyoruz. Ambalajlı taşıma sırasında oyuncak kutularını ayrı işaretliyoruz, çünkü bu kutular varışta ilk açılan kutular oluyor. Kırılacak süsler, çerçeveler ve okul projeleri gibi hatıra değeri olan parçaları da ayrı kutuya alıyoruz.',
+      },
+      {
+        type: 'p',
+        text: 'Ücretsiz keşif sırasında evde çocuk olduğunu söylemeniz yeterli; hangi odanın en son toplanacağını, hangi kutuların ilk ineceğini ve taşıma saatini buna göre planlıyoruz. Okul saatine denk gelmeyen bir başlangıç saati seçmek bile günü belirgin biçimde rahatlatıyor.',
+      },
+    ],
+  },
 ]
 
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug)
